@@ -1,0 +1,626 @@
+/* CSS Document */
+.tabsnoseleccionados {
+	BORDER-RIGHT: #697782 1px solid; BORDER-TOP: #8997a2 1px solid; FONT-WEIGHT: bold; FONT-SIZE: 10px; BORDER-LEFT: #8997a2 1px solid; COLOR: #ffffff; BORDER-BOTTOM: #506070 1px solid; FONT-FAMILY: VERDANA; BACKGROUND-COLOR: #557799; 798792: 
+}
+.tabseleccionado {
+	BORDER-TOP: #506070 1px solid; FONT-SIZE: 10px; BORDER-BOTTOM: #283848 1px solid; BACKGROUND-COLOR: #225588; 384858: 
+}
+.tituloprimernivel {
+	BORDER-TOP: #4477aa 2px solid; FONT-WEIGHT: bold; FONT-SIZE: 12px; CURSOR: hand; COLOR: #ffffff; BORDER-BOTTOM: #225588 2px solid; FONT-FAMILY: VERDANA; BACKGROUND-COLOR: #336699
+}
+.titulotabla {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #ffffff; FONT-FAMILY: VERDANA; BACKGROUND-COLOR: #374b60
+}
+.celdastabla {
+	FONT-SIZE: 12px; COLOR: #333333; FONT-FAMILY: TAHOMA; BACKGROUND-COLOR: #f0f0f0
+}
+.celdastabla2 {
+	FONT-SIZE: 12px; FONT-FAMILY: TAHOMA; BACKGROUND-COLOR: #f0f0f0
+}
+.celdastabla3 {
+	FONT-SIZE: 12px;
+	FONT-FAMILY: TAHOMA;
+	BACKGROUND-COLOR: #D4D4D4;
+	text-transform: uppercase;
+
+}
+.menutop {
+	BORDER-RIGHT: #000000 1px solid; BORDER-TOP: #1e1e1e 1px solid; FONT-SIZE: 12px; BORDER-LEFT: #1e1e1e 1px solid; COLOR: #ffffff; BORDER-BOTTOM: #000000 1px solid; FONT-FAMILY: TAHOMA; BACKGROUND-COLOR: #000000; TEXT-ALIGN: center
+}
+.menutopover {
+	BORDER-RIGHT: #293d52 1px solid; BORDER-TOP: #65798e 1px solid; FONT-SIZE: 12px; BORDER-LEFT: #65798e 1px solid; CURSOR: hand; COLOR: #ffffff; BORDER-BOTTOM: #293d52 1px solid; FONT-FAMILY: TAHOMA; BACKGROUND-COLOR: #475b70; TEXT-ALIGN: center
+}
+.letramenutop {
+	FONT-WEIGHT: bold; COLOR: #ffffff; FONT-FAMILY: TAHOMA; TEXT-DECORATION: none
+}
+.titulomenulateral {
+	BORDER-TOP: #677580 1px solid; FONT-WEIGHT: bold; FONT-SIZE: 10px; CURSOR: hand; COLOR: #ffffff; BORDER-BOTTOM: #2b3944 1px solid; FONT-FAMILY: VERDANA; BACKGROUND-COLOR: #6A7E8E
+}
+.celdasmenulateral {
+	BORDER-TOP: #9fadb8 1px solid; FONT-SIZE: 10px; BORDER-BOTTOM: #63717c 1px solid; BACKGROUND-COLOR: #818f9a
+}
+.celdasmenulateralover {
+	BORDER-TOP: #96a6b3 1px solid; FONT-SIZE: 10px; CURSOR: ???????>???>??Ahand; BORDER-BOTTOM: #5a6a77 1px solid; BACKGROUND-COLOR: #70828F
+}
+.letraceldasmenulateral {
+	FONT-WEIGHT: bold; COLOR: #ffffff; FONT-FAMILY: VERDANA; TEXT-DECORATION: none
+}
+.marquesina {
+	FONT-SIZE: 10px;
+	COLOR: #ffffff;
+	FONT-FAMILY: Verdana;
+	BACKGROUND-COLOR: #999999;
+	cursor: hand;
+
+}
+.tituloblock {
+	FONT-SIZE: 10px; COLOR: #ffffff; FONT-FAMILY: VERDANA; BACKGROUND-COLOR: #495762
+}
+.celdasblock {
+	FONT-SIZE: 10px; COLOR: #333333; FONT-FAMILY: VERDANA; BACKGROUND-COLOR: #475b70
+}
+.encabezado {
+	FONT-SIZE: 14px; COLOR: #000000; FONT-FAMILY: Tahoma
+}
+.mensaje {
+	FONT-SIZE: 16px; COLOR: #9966ff; FONT-FAMILY: arial
+}
+.celdasfondolateral {
+	BACKGROUND-COLOR: #617387
+}
+.letra1 {
+	FONT-SIZE: 9px;
+	COLOR: #000066;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+}
+.letra2 {
+	FONT-SIZE: 12px; COLOR: #3010f0; FONT-FAMILY: TAHOMA
+}
+.letracateg {
+	FONT-SIZE: 12px; COLOR: #ffffff; FONT-FAMILY: VERDANA
+}
+A.lnktitnoticia1 {
+	FONT-WEIGHT: bold;
+	FONT-SIZE: 32px;
+	COLOR: red;
+	FONT-FAMILY: VERDANA;
+	TEXT-DECORATION: blink;
+	cursor: hand;
+
+}
+A.lnktitnoticia1:hover {
+	TEXT-DECORATION: underline
+}
+A.lnktitnoticia2 {
+	FONT-WEIGHT: bold;
+	FONT-SIZE: 18px;
+	COLOR: #900f00;
+	FONT-FAMILY: VERDANA;
+	TEXT-DECORATION: none;
+	cursor: hand;
+
+}
+A.lnktitnoticia2:hover {
+	TEXT-DECORATION: underline
+}
+A.lnktitnoticia3 {
+	FONT-SIZE: 16px; COLOR: #900f00; FONT-FAMILY: VERDANA; TEXT-DECORATION: none
+}
+A.lnktitnoticia3:hover {
+	TEXT-DECORATION: underline
+}
+A.lnksnoticia {
+	FONT-SIZE: 12px; FONT-FAMILY: TAHOMA; BACKGROUND-COLOR: #f0f0f0; TEXT-DECORATION: none
+}
+A.lnksnoticia:hover {
+	TEXT-DECORATION: underline
+}
+TABLE.tablanoticias {
+	BORDER-RIGHT: black 1px solid; BORDER-TOP: black 1px solid; BORDER-LEFT: black 1px solid; BORDER-BOTTOM: black 1px solid
+}
+INPUT {
+	BORDER-RIGHT: #333333 1px solid; BORDER-TOP: #333333 1px solid; FONT-SIZE: 10px; BORDER-LEFT: #333333 1px solid; COLOR: #333333; BORDER-BOTTOM: #333333 1px solid; FONT-FAMILY: Verdana,Arial,sans-serif; BACKGROUND-COLOR: #dddddd
+}
+TEXTAREA {
+	BORDER-RIGHT: #333333 1px solid; BORDER-TOP: #333333 1px solid; FONT-SIZ???????>???>??AE: 10px; BORDER-LEFT: #333333 1px solid; COLOR: #333333; BORDER-BOTTOM: #333333 1px solid; FONT-FAMILY: Verdana,Arial,sans-serif; BACKGROUND-COLOR: #dddddd
+}
+SELECT {
+	BORDER-RIGHT: #333333 1px solid; BORDER-TOP: #333333 1px solid; FONT-SIZE: 10px; BORDER-LEFT: #333333 1px solid; COLOR: #333333; BORDER-BOTTOM: #333333 1px solid; FONT-FAMILY: Verdana,Arial,sans-serif; BACKGROUND-COLOR: #dddddd
+}
+INPUT.radio {
+	BORDER-RIGHT: medium none; BORDER-TOP: medium none; BORDER-LEFT: medium none; BORDER-BOTTOM: medium none; BACKGROUND-COLOR: transparent
+}
+INPUT.checkbox {
+	BORDER-RIGHT: medium none; BORDER-TOP: medium none; BORDER-LEFT: medium none; BORDER-BOTTOM: medium none; BACKGROUND-COLOR: transparent
+}
+INPUT.botonbloque {
+	BORDER-RIGHT: #333333 1px solid; BORDER-TOP: #333333 1px solid; FONT-SIZE: 10px; BORDER-LEFT: #333333 1px solid; CURSOR: hand; COLOR: #ffffff; BORDER-BOTTOM: #333333 1px solid; FONT-FAMILY: Verdana,Arial,sans-serif; BACKGROUND-COLOR: #495762
+}
+INPUT.botonbloqueover {
+	BORDER-RIGHT: #333333 1px solid; BORDER-TOP: #333333 1px solid; FONT-SIZE: 10px; BORDER-LEFT: #333333 1px solid; CURSOR: hand; COLOR: #ffffff; BORDER-BOTTOM: #333333 1px solid; FONT-FAMILY: Verdana,Arial,sans-serif; BACKGROUND-COLOR: #677580
+}
+BODY { 
+	SCROLLBAR-FACE-COLOR: #818f9a; MARGIN: 1px; SCROLLBAR-HIGHLIGHT-COLOR: #818f9a; SCROLLBAR-SHADOW-COLOR: #818f9a; SCROLLBAR-3DLIGHT-COLOR: #666666; SCROLLBAR-ARROW-COLOR: #ffffff; SCROLLBAR-TRACK-COLOR: #a0a0a0; SCROLLBAR-DARKSHADOW-COLOR: #666666; BACKGROUND-COLOR: #eeeef5
+}
+INPUT {
+	FONT-SIZE: 11px; FONT-FAMILY: Verdana,Arial,sans-serif
+}
+SELECT {
+	FONT-SIZE: 10px; FONT-FAMILY: Verdana,Arial,sans-serif
+}
+.titulofond {
+	FONT-WEIGHT: bold; FONT-SIZE: 16px; COLOR: #3010f0; FONT-FAMILY: Verdana,Arial,sans-serif
+}
+.subtitulofond {
+	FONT-SIZE: 10px; FONT-FAMILY: Verdana,Arial,sans-serif
+}
+.titulobusc {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana,Arial,sans-serif
+}
+.contenidobusc {
+	FONT-SIZE: 10px;
+	FONT-FAMILY: Verdana,Arial,sans-serif;
+	height: 15px;
+
+}
+.vinculo {
+	FONT-SIZE: 10px;
+	CURSOR: hand;
+	FONT-FAMILY: VERDANA;
+	color: #0000FF;
+	border-top: 0px none;
+	border-right: 0px none;
+	border-bottom: 0px none;
+	border-left: 0px none;
+	list-style-type: none;
+	text-decoration: none;
+
+}
+boton {
+
+	BORDER-RIGHT: #333333 1px solid; BORDER-TOP: #333333 1px solid; FONT-SIZE: 10px; BORDER-LEFT: #333333 1px solid; CURSOR: hand; COLOR: #ffffff; BORDER-BOTTOM: #333333 1px solid; FONT-FAMILY: Verdana,Arial,sans-serif; BACKGROUND-COLOR: #677580
+}
+.boton {
+	FONT-SIZE: 10px;
+	CURSOR: hand;
+	COLOR: #000099;
+	FONT-FAMILY: Verdana, Arial, sans-serif;
+	border-top: 2px solid #000066;
+	border-right: 2px solid #000066;
+	border-bottom: 1px solid #0000CC;
+	border-left: 1px solid #0000CC;
+
+
+}
+.vinculochi {
+	FONT-WEIGHT: normal;
+	FONT-SIZE: 10px;
+	CURSOR: hand;
+	FONT-FAMILY: Geneva, Arial, Helvetica, sans-serif;
+	color: #0000FF;
+	list-style-type: none;
+	text-decoration: none;
+	border: 0px none;
+
+
+
+
+}
+.titulomenulateralCopia {
+
+	BORDER-TOP: 1px solid #677580; FONT-WEIGHT: bold; FONT-SIZE: 12px; CURSOR: auto; COLOR: #ffffff; BORDER-BOTTOM: 1px solid; FONT-FAMILY: Geneva, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #6A7E8E
+}
+.letraceldasmenulateralCopia {
+	FONT-WEIGHT: bold;
+	COLOR: #000066;
+	FONT-FAMILY: Geneva, Arial, Helvetica, sans-serif;
+	TEXT-DECORATION: none;
+	font-size: 12px;
+
+}
+.boton1 {
+	text-decoration: blink;
+	cursor: hand;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+
+}
+.letrac {
+	FONT-SIZE: 10px;
+	COLOR: #000066;
+	FONT-FAMILY: Geneva, Arial, Helvetica, sans-serif;
+	font-style: normal;
+	font-variant: normal;
+	padding: 0px;
+	border-left-style: solid;
+	border-left-color: #A0A0A0;
+	border-left-width: thin;
+	border-top-width: medium;
+	border-top-style: none;
+	list-style-type: square;
+	background-color: #CCCCCC;
+
+
+
+
+
+
+
+
+
+}
+.letrad {
+	FONT-SIZE: 10px;
+	COLOR: #000066;
+	FONT-FAMILY: Geneva, Arial, Helvetica, sans-serif;
+	font-style: normal;
+	font-variant: normal;
+	padding: 0px;
+	border-left-style: solid;
+	border-left-color: #666666;
+	border-left-width: thin;
+	border-top-width: thin;
+	border-top-style: none;
+	list-style-type: square;
+	font-weight: bold;
+	border-bottom-width: thin;
+	border-bottom-style: none;
+
+
+}
+.borde {
+	border: 1px solid #000066;
+	cursor: auto;
+}
+.acta1 {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 8px;
+}
+.acta6 {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 6px;
+	border-top: 1px solid #000000;
+	border-right: 0px none;
+	border-bottom: 01px solid #000000;
+	border-left: 1px solid #000000;
+
+
+}
+.acta7 {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 7px;
+	height: 12px;
+	border-right-width: 0px;
+	border-right-style: none;
+	border-left-width: 1px;
+	border-left-style: solid;
+	border-left-color: #000000;
+
+
+
+}
+.acta8 {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 8px;
+	border-top: 1px solid #000000;
+	border-right: thin none;
+	border-bottom: 1px solid #000000;
+	border-left: 1px solid #000000;
+
+
+}
+.acta9 {
+
+
+
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 9px;
+}
+.acta10 {
+
+
+
+
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+}
+.acta11 {
+
+
+
+
+
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+}
+.acta12 {
+
+
+
+
+
+
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+.acta13 {
+
+
+
+
+
+
+
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 13px;
+}
+.acta14 {
+
+
+
+
+
+
+
+
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+}
+.acta15 {
+
+
+
+
+
+
+
+
+
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 15px;
+}
+.acta16 {
+
+
+
+
+
+
+
+
+
+
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+}
+.acta17 {
+
+
+
+
+
+
+
+
+
+
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 17px;
+}
+.tablaacta {
+	border-top-width: 0px;
+	border-right-width: 1px;
+	border-bottom-width: 0px;
+	border-left-width: 1px;
+	border-top-style: none;
+	border-right-style: solid;
+	border-bottom-style: none;
+	border-left-style: solid;
+	border-right-color: #000000;
+	border-left-color: #000000;
+}
+.acta8na {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 8px;
+	border-top: 1px solid #000000;
+	border-right: 0px none;
+	border-bottom: 1px solid #000000;
+	border-left: 0px none;
+
+}
+.acta81 {
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 8px;
+	border-top: 1px solid #000000;
+	border-right: 1px solid #000000;
+	border-bottom: 1px solid #000000;
+	border-left: 1px solid #000000;
+}
+.acta6a {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 6px;
+	border-top: 1px solid #000000;
+	border-right: 0px none;
+	border-bottom: 1px solid #000000;
+	border-left: 0px none;
+
+}
+.acta7a {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 7px;
+	height: 12px;
+	border-right-width: 1px;
+	border-right-style: solid;
+	border-left-width: 1px;
+	border-left-style: solid;
+	border-left-color: #000000;
+	border-right-color: #000000;
+
+}
+.acta7b {
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 7px;
+	height: 12px;
+	border-right-width: 0px;
+	border-right-style: none;
+	border-left-width: 0px;
+	border-left-style: none;
+}
+.acta7ray {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 7px;
+	height: 12px;
+	border-right-width: 0px;
+	border-right-style: none;
+	border-left-width: 1px;
+	border-left-style: solid;
+	border-left-color: #000000;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #000000;
+
+}
+.acta7aray {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 7px;
+	height: 12px;
+	border-right-width: 1px;
+	border-right-style: solid;
+	border-left-width: 1px;
+	border-left-style: solid;
+	border-left-color: #000000;
+	border-right-color: #000000;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #000000;
+
+}
+.acta7bray {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 7px;
+	height: 12px;
+	border-right-width: 0px;
+	border-right-style: none;
+	border-left-width: 0px;
+	border-left-style: none;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #000000;
+
+}
+.bordene {
+
+	border: 1px solid #000000;
+	cursor: hand;
+}
+.acta80 {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 8px;
+	border-top: 0px none;
+	border-right: 0px none;
+	border-bottom: 0px none;
+	border-left: 0px none;
+	height: 20px;
+
+
+}
+.acta6b {
+
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 6px;
+	border-top: 0px none;
+	border-right: 0px none;
+	border-bottom: 0px none;
+	border-left: 0px none;
+	text-decoration: overline;
+}
+.acta9a {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	text-decoration: overline;
+
+}
+.letracelda {
+
+	FONT-SIZE: 11px;
+	COLOR: #000066;
+	FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+	font-style: normal;
+	font-variant: normal;
+	padding: 0px;
+	border-left-style: solid;
+	border-left-color: #666666;
+	border-left-width: thin;
+	border-top-width: thin;
+	border-top-style: none;
+	list-style-type: square;
+	font-weight: normal;
+	border-bottom-width: thin;
+	border-bottom-style: none;
+}
+.bordeabajo {
+	cursor: hand;
+	border-top: 0px none;
+	border-right: 0px none;
+	border-bottom: 2px solid #000099;
+	border-left: 0px none;
+
+}
+.acta10aba {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #000099;
+
+}
+.borde2 {
+	border: 1px solid #8B9DF3;
+	cursor: auto;
+	text-decoration: none;
+	margin: 0px;
+	padding: 0px;
+}
+.letra1hoja {
+	FONT-SIZE: 9px;
+	COLOR: #000066;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	text-decoration: underline;
+	text-transform: capitalize;
+}
+.letra3 {
+
+	FONT-SIZE: 12px; COLOR: #3010f0; FONT-FAMILY: TAHOMA
+}
+.letra4 {
+
+	FONT-SIZE: 11px; COLOR: #000066; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.letra5 {
+
+	FONT-SIZE: 8px; COLOR: #000066; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.letra6 {
+	FONT-SIZE: 10px;
+	COLOR: #000066;
+	FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+	text-transform: capitalize;
+}
+.letra7 {
+	FONT-SIZE: 9px;
+	COLOR: #000066;
+	FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+	text-transform: capitalize;
+}
